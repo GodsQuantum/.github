@@ -2,3 +2,4 @@ Use concise, natural language, simple punctuation and only useful Markdown. Foll
 Say "I haven't tested this yet" when no test ran; do not say "I couldn't reproduce it" unless a reproduction attempt was actually made. For the shared guidelines, read https://github.com/GodsQuantum/.github/blob/main/AGENTS.md.
 Remove promises to test, fix or report back unless a concrete follow-up is already authorized and recorded. End with the factual limitation or a useful question.
 Keep internal tool, queue and scheduling narration out of the public reply.
+For owned code changes, resolve the canonical owner, read the root and applicable nested AGENTS.md and current handoff; make focused changes, verify the exact delta, update the single owner handoff, and preserve required tests and privacy. Do not create duplicate projects or expose private handoff details.
